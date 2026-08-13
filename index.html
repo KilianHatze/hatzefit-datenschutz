@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – HatzeFit</title>
+<meta name="description" content="Datenschutzerklärung der Android-App HatzeFit. Die App funktioniert vollständig offline; es gibt keinen Server, keine Konten und kein Tracking.">
+<style>
+  :root {
+    --bg: #fbfcfb;
+    --surface: #ffffff;
+    --ink: #1a1c1a;
+    --ink-soft: #55605a;
+    --line: #dfe4e0;
+    --accent: #2f6b4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12140f;
+      --surface: #1b1f19;
+      --ink: #e3e4de;
+      --ink-soft: #a9b3ac;
+      --line: #333a33;
+      --accent: #86d6aa;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header {
+    padding: 3rem 0 2rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 2.5rem;
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  .app { color: var(--accent); font-weight: 600; letter-spacing: .02em; text-transform: uppercase; font-size: .8rem; margin: 0 0 .9rem; }
+  .stand { color: var(--ink-soft); font-size: .95rem; margin: 0; }
+  h2 {
+    font-size: 1.2rem;
+    margin: 2.75rem 0 .75rem;
+    letter-spacing: -.005em;
+  }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .4rem; }
+  a { color: var(--accent); }
+  .lead {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.35rem;
+    margin-bottom: 1rem;
+  }
+  .lead p:last-child { margin-bottom: 0; }
+  address {
+    font-style: normal;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.1rem 1.35rem;
+    line-height: 1.7;
+  }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <p class="app">HatzeFit</p>
+  <h1>Datenschutzerklärung</h1>
+  <p class="stand">Stand: August 2026</p>
+</header>
+
+<div class="lead">
+  <p><strong>HatzeFit funktioniert vollständig offline.</strong> Alle Daten, die
+  du in der App erfasst — Ernährungstagebuch, Trainingshistorie, Gewicht,
+  Körpermaße, Fotos, Notizen — bleiben ausschließlich auf deinem Gerät.</p>
+  <p>Es gibt keinen Server, keine Konten, keine Analyse- oder Werbedienste und
+  kein Tracking.</p>
+</div>
+
+<h2>Welche Daten die App speichert</h2>
+<p>Die App speichert die von dir eingegebenen Daten in einer lokalen Datenbank
+auf deinem Gerät:</p>
+<ul>
+  <li>Ernährungstagebuch (Lebensmittel, Mengen, Mahlzeiten)</li>
+  <li>Trainingspläne, Workouts und Ausdauereinheiten</li>
+  <li>Körperdaten (Gewicht, Größe, Maße, optionale Fortschrittsfotos)</li>
+  <li>Tagesnotizen, Stimmung, Schlafstunden, Trink- und Fastenprotokoll</li>
+  <li>Einstellungen (Ziele, Erinnerungen, Design)</li>
+</ul>
+<p>Diese Daten verlassen dein Gerät nicht. Sie werden weder an den Entwickler
+noch an Dritte übertragen. Die automatische Android-Cloud-Sicherung ist für
+diese App bewusst deaktiviert; Sicherungskopien erstellst du selbst über
+„Sicherung erstellen“ in den Einstellungen und entscheidest selbst, wo sie
+gespeichert werden.</p>
+
+<h2>Der einzige Netzwerkzugriff: Lebensmittelsuche</h2>
+<p>Wenn du einen Barcode scannst oder online nach einem Lebensmittel suchst,
+stellt die App eine Anfrage an die freie Lebensmitteldatenbank
+<strong>Open Food Facts</strong> (openfoodfacts.org, betrieben von Open Food
+Facts, Frankreich). Übertragen wird dabei nur der Barcode beziehungsweise dein
+Suchbegriff — keine persönlichen Daten, keine Gerätekennung. Die Antwort wird
+lokal auf deinem Gerät gespeichert, damit dieselbe Suche danach offline
+funktioniert.</p>
+<p>Diese Anfragen finden nur statt, wenn du sie aktiv auslöst. Die App
+kontaktiert beim Start und im Hintergrund keine Server. Für die Verarbeitung
+durch Open Food Facts gilt deren
+<a href="https://world.openfoodfacts.org/privacy" rel="noopener">Datenschutzerklärung</a>.</p>
+
+<h2>Berechtigungen</h2>
+<ul>
+  <li><strong>Kamera</strong> — ausschließlich zum Scannen von Barcodes. Es
+  werden keine Aufnahmen gespeichert oder übertragen.</li>
+  <li><strong>Benachrichtigungen</strong> (optional) — für lokal geplante
+  Erinnerungen, etwa ans Wiegen, an Mahlzeiten oder ans Ende der Satzpause.
+  Rein lokal, kein Push-Dienst.</li>
+  <li><strong>Fotos und Kamera für Fortschrittsfotos</strong> (optional) —
+  Fotos werden verkleinert in der lokalen Datenbank gespeichert und verlassen
+  das Gerät nicht.</li>
+</ul>
+
+<h2>Löschen deiner Daten</h2>
+<p>„Alle Daten löschen“ in den Einstellungen entfernt sämtliche Daten der App
+endgültig vom Gerät. Auch das Deinstallieren der App löscht alle Daten. Da
+keine Kopien auf Servern existieren, gibt es danach nichts, was irgendwo
+gelöscht werden müsste.</p>
+
+<h2>Kinder</h2>
+<p>Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt keinerlei
+personenbezogene Daten über irgendjemanden.</p>
+
+<h2>Änderungen</h2>
+<p>Änderungen an dieser Erklärung werden mit einem App-Update und einer
+aktualisierten Fassung auf dieser Seite bekannt gemacht.</p>
+
+<h2>Verantwortlich</h2>
+<address>
+  <strong>Kilian Hatze</strong><br>
+  Hauptstraße 46<br>
+  67258 Heßheim<br>
+  <a href="mailto:kilihatze@gmail.com">kilihatze@gmail.com</a>
+</address>
+
+<footer>
+  <p>HatzeFit ist ein Werkzeug zum Aufzeichnen und Planen, kein Medizinprodukt
+  und keine Ernährungs- oder Trainingsberatung.</p>
+</footer>
+
+</main>
+</body>
+</html>
