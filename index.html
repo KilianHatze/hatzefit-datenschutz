@@ -102,6 +102,9 @@ auf deinem Gerät:</p>
   <li>Trainingspläne, Workouts und Ausdauereinheiten</li>
   <li>Körperdaten (Gewicht, Größe, Maße, optionale Fortschrittsfotos)</li>
   <li>Tagesnotizen, Stimmung, Schlafstunden, Trink- und Fastenprotokoll</li>
+  <li>Schrittzahlen pro Tag, wenn du den Schrittzähler einschaltest (siehe
+  unten)</li>
+  <li>Dein regelmäßiges Training (Sportart, Einheiten pro Woche, Dauer)</li>
   <li>Einstellungen (Ziele, Erinnerungen, Design)</li>
 </ul>
 <p>Diese Daten verlassen dein Gerät nicht. Sie werden weder an den Entwickler
@@ -133,7 +136,33 @@ durch Open Food Facts gilt deren
   <li><strong>Fotos und Kamera für Fortschrittsfotos</strong> (optional) —
   Fotos werden verkleinert in der lokalen Datenbank gespeichert und verlassen
   das Gerät nicht.</li>
+  <li><strong>Körperliche Aktivität / Aktivitätserkennung</strong>
+  (<code>android.permission.ACTIVITY_RECOGNITION</code>, optional) — siehe den
+  nächsten Abschnitt.</li>
 </ul>
+
+<h2>Schrittzähler (optional)</h2>
+<p>Der Schrittzähler ist <strong>standardmäßig ausgeschaltet</strong>. Erst
+wenn du ihn in den Einstellungen einschaltest, fragt die App die
+Android-Berechtigung „Körperliche Aktivität“ ab. Lehnst du sie ab, bleibt der
+Schalter aus, die App sagt dir warum, und alles andere funktioniert
+unverändert weiter.</p>
+<p>Ist er eingeschaltet, liest die App <strong>ausschließlich den im Gerät
+verbauten Schrittzähler-Sensor</strong> aus — also nur die Zahl der Schritte.
+Es werden keine Aktivitätsarten erkannt, keine Standortdaten verwendet und
+keine Daten anderer Apps gelesen; Health Connect wird nicht genutzt.</p>
+<p>Wofür die Schrittzahl verwendet wird:</p>
+<ol>
+  <li>Anzeige der heutigen Schritte auf der Übersicht, wahlweise gegen ein
+  selbst gesetztes Tagesziel.</li>
+  <li>Berechnung deines Kalorienbedarfs: aus den Schritten der letzten 14 Tage
+  bildet die App einen Durchschnitt, damit der Tagesbedarf zu deiner
+  tatsächlichen Alltagsbewegung passt statt nur zu einer
+  Selbsteinschätzung.</li>
+</ol>
+<p>Die Schrittzahlen werden wie alle anderen Daten nur lokal auf deinem Gerät
+gespeichert und nicht übertragen. Es läuft dafür kein Hintergrunddienst: der
+Sensor wird nur gelesen, während die App geöffnet ist.</p>
 
 <h2>Löschen deiner Daten</h2>
 <p>„Alle Daten löschen“ in den Einstellungen entfernt sämtliche Daten der App
